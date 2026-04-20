@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Ember Steakhouse | Nhà hàng Bít tết cao cấp</title>
+    <meta
+      name="description"
+      content="Prime Ember Steakhouse - Trải nghiệm bít tết cao cấp với không gian ấm cúng, thực đơn tinh tuyển và dịch vụ chuyên nghiệp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/pages/home.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container topbar">
+        <p data-i18n="topbar.openHours">Mở cửa mỗi ngày: 11:00 - 22:30</p>
+        <p data-i18n="topbar.hotline">Hotline: +84 901 234 567</p>
+      </div>
+
+      <div class="container navbar">
+        <a class="brand" href="#">Prime Ember</a>
+        <nav class="nav-links">
+          <a href="#about" data-i18n="nav.about">Giới thiệu</a>
+          <a href="#menu" data-i18n="nav.menu">Thực đơn</a>
+          <a href="#specialties" data-i18n="nav.specialties">Món nổi bật</a>
+          <a href="#reservation" data-i18n="nav.reservation">Đặt bàn</a>
+        </nav>
+        <div class="header-actions">
+          <button class="lang-toggle" type="button" data-language-toggle>VI | EN</button>
+          <a class="btn btn-primary" href="#reservation" data-i18n="nav.bookTable">Đặt bàn</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Từ năm 2012</p>
+          <h1 data-i18n="hero.title">Tinh hoa bít tết nướng lửa</h1>
+          <p data-i18n="hero.description">
+            Thưởng thức các phần thịt hảo hạng được nướng lửa trực tiếp, mang hương vị đậm đà và tinh tế.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reservation" data-i18n="hero.ctaPrimary">Đặt ngay</a>
+            <a class="btn btn-secondary" href="#menu" data-i18n="hero.ctaSecondary">Xem thực đơn</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="specialties" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="specialties.eyebrow">Tuyển chọn đặc trưng</p>
+            <h2 data-i18n="specialties.title">Những món bít tết được yêu thích</h2>
+          </div>
+
+          <div class="grid cards-3">
+            <article class="card dish-card">
+              <h3>Tomahawk Ribeye</h3>
+              <p data-i18n="specialties.items.tomahawk">
+                Vân mỡ đẹp, vị thịt bò đậm đà, dùng kèm khoai nghiền nấm truffle.
+              </p>
+              <p class="price">1,590,000 VND</p>
+            </article>
+
+            <article class="card dish-card">
+              <h3>Wagyu Striploin MB7+</h3>
+              <p data-i18n="specialties.items.wagyu">
+                Kết cấu mềm mịn, hương thơm tinh tế, độ mềm thượng hạng.
+              </p>
+              <p class="price">1,290,000 VND</p>
+            </article>
+
+            <article class="card dish-card">
+              <h3>Filet Mignon</h3>
+              <p data-i18n="specialties.items.filet">
+                Phần lõi nạc mềm, dùng kèm sốt demi-glace rượu vang đỏ.
+              </p>
+              <p class="price">990,000 VND</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-alt">
+        <div class="container two-column">
+          <div>
+            <p class="eyebrow" data-i18n="about.eyebrow">Câu chuyện thương hiệu</p>
+            <h2 data-i18n="about.title">Tay nghề cổ điển, vị ngon hiện đại</h2>
+            <p data-i18n="about.descriptionOne">
+              Prime Ember Steakhouse kết hợp kỹ thuật nướng truyền thống cùng tiêu chuẩn ẩm thực hiện đại.
+            </p>
+            <p data-i18n="about.descriptionTwo">
+              Chúng tôi chọn thịt bò có nguồn gốc minh bạch và kết hợp món ăn kèm theo mùa để tạo trải nghiệm ẩm thực hài hòa.
+            </p>
+          </div>
+          <div class="quote-card">
+            <p data-i18n="about.quote">
+              "Bít tết ngon không chỉ được nấu chín, mà còn được trân trọng."
+            </p>
+            <span data-i18n="about.quoteAuthor">- Bếp trưởng</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="menu.eyebrow">Điểm nhấn thực đơn</p>
+            <h2 data-i18n="menu.title">Gợi ý kết hợp đáng thử</h2>
+          </div>
+
+          <div class="menu-list">
+            <article class="menu-item">
+              <div>
+                <h3>Australian Ribeye + House Red</h3>
+                <p data-i18n="menu.items.ribeye">Bò mọng nước, sốt tiêu xanh.</p>
+              </div>
+              <span>890,000 VND</span>
+            </article>
+
+            <article class="menu-item">
+              <div>
+                <h3>Salmon Tartare + Citrus Salad</h3>
+                <p data-i18n="menu.items.salmon">Tươi mát, thanh vị, cân bằng.</p>
+              </div>
+              <span>420,000 VND</span>
+            </article>
+
+            <article class="menu-item">
+              <div>
+                <h3>Lava Chocolate + Vanilla Bean Ice Cream</h3>
+                <p data-i18n="menu.items.dessert">Kết thúc ngọt ngào, tròn vị.</p>
+              </div>
+              <span>240,000 VND</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="reviews.eyebrow">Cảm nhận thực khách</p>
+            <h2 data-i18n="reviews.title">Được yêu thích bởi tín đồ bít tết</h2>
+          </div>
+
+          <div class="grid cards-2">
+            <article class="card">
+              <p data-i18n="reviews.first">
+                "Độ chín chuẩn xác, phục vụ chu đáo nhưng rất tinh tế."
+              </p>
+              <span>- Minh Anh</span>
+            </article>
+            <article class="card">
+              <p data-i18n="reviews.second">
+                "Không gian lý tưởng cho hẹn hò và tiếp khách."
+              </p>
+              <span>- Jason Tran</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservation" class="section reservation">
+        <div class="container reservation-box">
+          <div>
+            <p class="eyebrow" data-i18n="reservation.eyebrow">Đặt bàn trước</p>
+            <h2 data-i18n="reservation.title">Cho buổi tối thêm trọn vẹn</h2>
+            <p data-i18n="reservation.description">
+              Gọi điện hoặc gửi email để xác nhận khung giờ bạn mong muốn.
+            </p>
+          </div>
+          <div class="reservation-actions">
+            <a class="btn btn-primary" href="tel:+84901234567" data-i18n="reservation.call">Gọi ngay</a>
+            <a class="btn btn-secondary" href="mailto:booking@primeember.vn" data-i18n="reservation.email">Email đặt bàn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Prime Ember Steakhouse</h3>
+          <p data-i18n="footer.description">
+            Trải nghiệm bít tết cao cấp ngay trung tâm thành phố.
+          </p>
+        </div>
+        <div>
+          <h3 data-i18n="footer.addressTitle">Địa chỉ</h3>
+          <p>28 Nguyen Hue, District 1, Ho Chi Minh City</p>
+        </div>
+        <div>
+          <h3 data-i18n="footer.contactTitle">Liên hệ</h3>
+          <p>+84 901 234 567</p>
+          <p>booking@primeember.vn</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+  </body>
+</html>
